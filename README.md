@@ -4,6 +4,7 @@
   <h3><i>The Unbroken Valley Shield — Offline-First Community Safety Grid</i></h3>
 
   <p><b>Chitral AI Challenge 2026 Submission</b></p>
+  <p><b>Live Demo:</b> <a href="https://ryannkhan-oss.github.io/Awaz-ai/">https://ryannkhan-oss.github.io/Awaz-ai/</a></p>
 
   [![Platform](https://img.shields.io/badge/Platform-Android_Native_%7C_WebView-brightgreen?style=for-the-badge&logo=android)](https://github.com/ryannkhan-oss/Awaz-ai)
   [![AI Engine](https://img.shields.io/badge/AI_Engine-TinyML_TensorFlow_Lite-FF6F00?style=for-the-badge&logo=tensorflow)](https://github.com/ryannkhan-oss/Awaz-ai)
