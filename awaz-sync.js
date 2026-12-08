@@ -1,5 +1,5 @@
 /* AWAZ AI server sync. Set API_BASE after deploying the Worker. */
-(()=>{const API_BASE="https://YOUR-AWAZ-WORKER.workers.dev";
+(()=>{const API_BASE="https://awaz-safety-api.mdaudkhan143.workers.dev";
 const ready=()=>API_BASE.startsWith("https://")&&!API_BASE.includes("YOUR-AWAZ-WORKER");
 const hex=async s=>{const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(s));return [...new Uint8Array(b)].map(v=>v.toString(16).padStart(2,"0")).join("")};
 const request=async(path,opts={})=>{if(!ready())throw new Error("AWAZ server is not configured yet");const r=await fetch(API_BASE+path,{credentials:"include",...opts,headers:{"Content-Type":"application/json",...(opts.headers||{})}});const d=await r.json().catch(()=>({}));if(!r.ok)throw new Error(d.error||("HTTP "+r.status));return d};
